@@ -1,0 +1,230 @@
+{
+  "complaints": [
+    {
+      "id": "comp-001",
+      "title": "Major Potholes near Panch Batti, MI Road",
+      "description": "Several deep potholes have formed on MI Road near the Panch Batti intersection. It is causing severe traffic bottlenecks, especially during peak hours. Some bikers have slipped due to loose gravel.",
+      "category": "Roads & Sidewalks",
+      "imageUrl": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?auto=format&fit=crop&q=80&w=600",
+      "latitude": 26.9152,
+      "longitude": 75.8115,
+      "address": "Panch Batti, M.I. Road, Jaipur, Rajasthan 302001",
+      "reportedBy": "Aarav Sharma",
+      "reportedByEmail": "aarav@example.com",
+      "reportedAt": "2026-06-20T12:55:42.000Z",
+      "status": "In Progress",
+      "priorityScore": 84,
+      "duplicateCount": 3,
+      "duplicateOf": null,
+      "severity": "High",
+      "urgencyScore": 8,
+      "department": "Jaipur Development Authority (JDA)",
+      "recommendedAction": "Apply immediate cold mix asphalt patch and schedule full resurfacing for this block.",
+      "estimatedResolutionTime": "2 days",
+      "upvotes": [
+        "priya@example.com",
+        "amit@example.com",
+        "neha@example.com"
+      ],
+      "verificationsCount": 3,
+      "history": [
+        {
+          "status": "Reported",
+          "updatedAt": "2026-06-20T12:55:42.000Z",
+          "updatedBy": "Aarav Sharma",
+          "notes": "Initial citizen report."
+        },
+        {
+          "status": "Verified",
+          "updatedAt": "2026-06-21T12:55:42.000Z",
+          "updatedBy": "AI Duplicate Agent",
+          "notes": "Verified by system. Merged 2 duplicate reports from nearby locations. Priority boosted."
+        },
+        {
+          "status": "In Progress",
+          "updatedAt": "2026-06-22T12:55:42.000Z",
+          "updatedBy": "Admin - Municipal Roads Team",
+          "notes": "Work order #9928 dispatched to field repair crew."
+        }
+      ]
+    },
+    {
+      "id": "comp-002",
+      "title": "Non-functional Streetlights on Janpath, C-Scheme",
+      "description": "The streetlights along Janpath near the Udai Path crossing have been non-functional for over a week. The dark stretch is highly unsafe for pedestrians and residents walking at night.",
+      "category": "Public Utilities",
+      "imageUrl": "https://images.unsplash.com/photo-1509024644558-2f56ce76c490?auto=format&fit=crop&q=80&w=600",
+      "latitude": 26.9076,
+      "longitude": 75.8034,
+      "address": "Janpath, C-Scheme, Jaipur, Rajasthan 302005",
+      "reportedBy": "Priya Patel",
+      "reportedByEmail": "priya@example.com",
+      "reportedAt": "2026-06-22T12:55:42.000Z",
+      "status": "Verified",
+      "priorityScore": 65,
+      "duplicateCount": 1,
+      "duplicateOf": null,
+      "severity": "Medium",
+      "urgencyScore": 6,
+      "department": "Jaipur Nagar Nigam (JNN)",
+      "recommendedAction": "Replace standard high-pressure sodium bulb with new energy-efficient LED fixture.",
+      "estimatedResolutionTime": "5 days",
+      "upvotes": [
+        "aarav@example.com"
+      ],
+      "verificationsCount": 1,
+      "history": [
+        {
+          "status": "Reported",
+          "updatedAt": "2026-06-22T12:55:42.000Z",
+          "updatedBy": "Priya Patel",
+          "notes": "Initial citizen report."
+        },
+        {
+          "status": "Verified",
+          "updatedAt": "2026-06-23T12:55:42.000Z",
+          "updatedBy": "Admin - Dispatcher",
+          "notes": "AI severity and department assessment verified by dispatcher."
+        }
+      ]
+    },
+    {
+      "id": "comp-003",
+      "title": "Water Pipeline Leakage near GT Mall, Malviya Nagar",
+      "description": "Main supply water pipeline has burst on the service road near Gaurav Tower (GT). Thousands of liters of drinking water are being wasted and water pressure in the block is extremely low.",
+      "category": "Water & Sanitation",
+      "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600",
+      "latitude": 26.8532,
+      "longitude": 75.8045,
+      "address": "Gaurav Tower Marg, Malviya Nagar, Jaipur, Rajasthan 302017",
+      "reportedBy": "Amit Verma",
+      "reportedByEmail": "amit@example.com",
+      "reportedAt": "2026-06-24T18:55:42.000Z",
+      "status": "Reported",
+      "priorityScore": 95,
+      "duplicateCount": 1,
+      "duplicateOf": null,
+      "severity": "Critical",
+      "urgencyScore": 10,
+      "department": "Public Health Engineering Department (PHED)",
+      "recommendedAction": "Urgent main valve isolation, excavation, and section pipe replacement to stem massive water loss.",
+      "estimatedResolutionTime": "12 hours",
+      "upvotes": [
+        "neha@example.com",
+        "aarav@example.com"
+      ],
+      "verificationsCount": 2,
+      "history": [
+        {
+          "status": "Reported",
+          "updatedAt": "2026-06-24T18:55:42.000Z",
+          "updatedBy": "Amit Verma",
+          "notes": "Burst pipe reported with high flow. Flooding risk."
+        }
+      ]
+    },
+    {
+      "id": "comp-004",
+      "title": "Accumulated Garbage Pile near Hawa Mahal Entrance",
+      "description": "A large pile of tourist waste and plastic bags has accumulated near the main bazaar road close to Hawa Mahal entrance. It is creating a bad smell and ruining the aesthetic of this heritage site.",
+      "category": "Garbage & Sanitation",
+      "imageUrl": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&q=80&w=600",
+      "latitude": 26.9239,
+      "longitude": 75.8267,
+      "address": "Hawa Mahal Road, Badi Choupad, Pink City, Jaipur, Rajasthan 302002",
+      "reportedBy": "Neha Gupta",
+      "reportedByEmail": "neha@example.com",
+      "reportedAt": "2026-06-17T12:55:42.000Z",
+      "status": "Resolved",
+      "priorityScore": 70,
+      "duplicateCount": 1,
+      "duplicateOf": null,
+      "severity": "Medium",
+      "urgencyScore": 5,
+      "department": "Jaipur Nagar Nigam (Heritage)",
+      "recommendedAction": "Dispatch bulky trash truck for clearance, sweep alleyway, and post illegal dumping fine warnings.",
+      "estimatedResolutionTime": "3 days",
+      "upvotes": [
+        "priya@example.com",
+        "amit@example.com"
+      ],
+      "verificationsCount": 2,
+      "history": [
+        {
+          "status": "Reported",
+          "updatedAt": "2026-06-17T12:55:42.000Z",
+          "updatedBy": "Neha Gupta",
+          "notes": "Reported bulk pile dumping."
+        },
+        {
+          "status": "Verified",
+          "updatedAt": "2026-06-18T12:55:42.000Z",
+          "updatedBy": "Admin",
+          "notes": "Cleared for pickup."
+        },
+        {
+          "status": "In Progress",
+          "updatedAt": "2026-06-19T12:55:42.000Z",
+          "updatedBy": "Sanitation Crew #12",
+          "notes": "Truck dispatched and waste removal in progress."
+        },
+        {
+          "status": "Resolved",
+          "updatedAt": "2026-06-20T12:55:42.000Z",
+          "updatedBy": "Sanitation Crew #12",
+          "notes": "Alleyway completely cleared and sanitized. Pictures uploaded of resolved site."
+        }
+      ]
+    }
+  ],
+  "users": {
+    "aarav@example.com": {
+      "email": "aarav@example.com",
+      "name": "Aarav Sharma",
+      "points": 250,
+      "badges": [
+        "First Responder",
+        "Pothole Patrol",
+        "Community Sentinel"
+      ],
+      "level": 3
+    },
+    "priya@example.com": {
+      "email": "priya@example.com",
+      "name": "Priya Patel",
+      "points": 180,
+      "badges": [
+        "First Responder",
+        "Eco Guardian"
+      ],
+      "level": 2
+    },
+    "amit@example.com": {
+      "email": "amit@example.com",
+      "name": "Amit Verma",
+      "points": 120,
+      "badges": [
+        "Utility Watchdog"
+      ],
+      "level": 1
+    },
+    "neha@example.com": {
+      "email": "neha@example.com",
+      "name": "Neha Gupta",
+      "points": 340,
+      "badges": [
+        "First Responder",
+        "Eco Guardian",
+        "Silver Civic Hero"
+      ],
+      "level": 4
+    },
+    "alex@example.com": {
+      "email": "alex@example.com",
+      "name": "Alex Rivera",
+      "points": 0,
+      "badges": [],
+      "level": 1
+    }
+  }
+}
